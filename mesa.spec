@@ -83,13 +83,13 @@
 # Disable LTO for now
 %global _lto_cflags %nil
 
-%global commit 47d7b9df4c11fa8d273c09da8f6cd37fa2484dc5
-%global shortcommit 47d7b9d
+%global commit 8314cf0c2f04e05c8fc757abedd54feb815dc768
+%global shortcommit 8314cf0
 
 Name:           mesa
 Summary:        Mesa graphics libraries
 Version:        26.3.0
-Release: 0.475.git%{commit}%{?dist}
+Release: 0.476.git%{commit}%{?dist}
 
 License:        MIT AND BSD-3-Clause AND SGI-B-2.0
 URL:            http://www.mesa3d.org
